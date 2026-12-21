@@ -1,0 +1,57 @@
+{
+  "build_date": "2026-12-21",
+  "gm_pct": 0.2200000000000015,
+  "night_orders": 29343,
+  "night_cm_before_refunds_per_order": -29.97699631257887,
+  "night_cm_adj_per_order": -32.81854699246848,
+  "day_cm_adj_per_order": 85.73625866341617,
+  "night_total_cm_adj": -962994.6244000024,
+  "weekly_night_cm": -120374.3280500003,
+  "positive_cities": [],
+  "negative_cities": [
+    "Bengaluru",
+    "Gurugram",
+    "Hyderabad",
+    "Mumbai"
+  ],
+  "worst_city": "Hyderabad",
+  "worst_city_cm_adj_per_order": -63.31184074293615,
+  "worst_hour_band": "03-04",
+  "worst_hour_band_cm_per_order": -133.10423253459334,
+  "overall_breakeven": "57.136604477691975",
+  "overall_actual": 32.74888392857143,
+  "city_table": [
+    {
+      "city": "Hyderabad",
+      "night_orders": 5061,
+      "night_cm_adj_per_order": -63.31184074293615,
+      "breakeven_orders_per_store_night": "56.07539684267805",
+      "actual_orders_per_store_night": 22.59375
+    },
+    {
+      "city": "Gurugram",
+      "night_orders": 5239,
+      "night_cm_adj_per_order": -62.00517598778396,
+      "breakeven_orders_per_store_night": "58.72264114454181",
+      "actual_orders_per_store_night": 23.388392857142858
+    },
+    {
+      "city": "Mumbai",
+      "night_orders": 8973,
+      "night_cm_adj_per_order": -20.739878658196787,
+      "breakeven_orders_per_store_night": "58.06993002365066",
+      "actual_orders_per_store_night": 40.05803571428572
+    },
+    {
+      "city": "Bengaluru",
+      "night_orders": 10070,
+      "night_cm_adj_per_order": -13.071434975173753,
+      "breakeven_orders_per_store_night": "56.07884606824051",
+      "actual_orders_per_store_night": 44.955357142857146
+    }
+  ],
+  "night_rule": 3,
+  "free_rule": 4,
+  "night_decision": "Pause night delivery: no city covers its costs.",
+  "free_decision": "Stop free night delivery."
+}

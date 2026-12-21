@@ -11,3 +11,4 @@ markdown
 pypdf
 pytest
 requests
+reportlab

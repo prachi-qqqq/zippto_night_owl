@@ -1,15 +1,13 @@
-# Makefile — Zippto Night Owl (targets extended in later phases)
+.PHONY: install all test dashboard
 
-.PHONY: download profile clean test
+install:
+	pip install -r requirements.txt
 
-download:
-	python src/00_download.py
-
-profile:
-	python src/01_profile.py
-
-clean:
-	python src/02_clean.py
+all:
+	python run_all.py
 
 test:
-	pytest tests/test_phase1.py
+	pytest tests/
+
+dashboard:
+	streamlit run dashboard/app.py
