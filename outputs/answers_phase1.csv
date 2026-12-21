@@ -1,0 +1,4 @@
+q_no,question,answer,method
+Q1,How many delivered orders are there after cleaning (all 16 weeks)?,316981,"len(orders_clean) == orders_clean.order_id.nunique() after dedup, test removal, status=='DELIVERED'"
+Q10,How many duplicate order rows did you remove?,3702,dup_key = order_id + '|' + is_refund_row; duplicated(keep='first') in file order over raw orders.csv
+Q11,How many raw rows have timestamps stamped in UTC?,102224,source_system == 'LEGACY_POS' (100% ISO-8601 UTC ending in 'Z') over all 340249 raw rows before any filtering
