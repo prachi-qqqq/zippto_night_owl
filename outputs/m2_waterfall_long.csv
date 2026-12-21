@@ -1,0 +1,19 @@
+segment,step,value_per_order
+Night,GMV,475.075972463619
+Night,Gross revenue,104.51671394199653
+Night,Discounts (neg),-10.840027945336194
+Night,Delivery fees,11.577718706335412
+Night,Net revenue,105.25440470299557
+Night,Rider cost (neg),-58.0
+Night,Packaging (neg),-7.0
+Night,Night store cost (neg),-70.23140101557442
+Night,Contribution margin,-29.97699631257887
+Day,GMV,575.3007707278574
+Day,Gross revenue,126.56616956012806
+Day,Discounts (neg),-11.726497025273048
+Day,Delivery fees,15.0
+Day,Net revenue,129.839672534855
+Day,Rider cost (neg),-34.81206236191241
+Day,Packaging (neg),-7.0
+Day,Night store cost (neg),-0.0
+Day,Contribution margin,88.02761017294293
