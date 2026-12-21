@@ -1,0 +1,30 @@
+{
+  "halo": {
+    "estimate": -0.003723799060852585,
+    "ci_low": -0.011734060522091513,
+    "ci_high": 0.004015102351756488,
+    "adopters_used": 7775,
+    "non_adopters_used": 28469,
+    "strata_used": 20,
+    "label": "Association, not causal. The randomised `day_orders` result is the causal evidence, and only for free delivery."
+  },
+  "forecast": {
+    "backtest_total_wape_pct": 7.945109078114005,
+    "backtest_city_wape_pct": {
+      "Bengaluru": 5.944931163954944,
+      "Gurugram": 7.377049180327869,
+      "Hyderabad": 8.774834437086094,
+      "Mumbai": 9.981973862100045
+    },
+    "forecast_4wk_total": 14280.0,
+    "forecast_4wk_by_city": {
+      "Bengaluru": 4844.0,
+      "Gurugram": 2567.0,
+      "Hyderabad": 2451.0,
+      "Mumbai": 4418.0
+    },
+    "forecast_start": "2026-11-23",
+    "forecast_end": "2026-12-20",
+    "note": "No trend or holiday effects are modelled."
+  }
+}

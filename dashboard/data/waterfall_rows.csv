@@ -1,0 +1,8 @@
+step,rows_removed,rows_remaining
+raw rows,0,340249
+- duplicates,3702,336547
+- test orders (incl. refunds),900,335647
+- non-delivered sales,8661,326986
+- orphan refunds,0,326986
+- refund rows (moved to refunds_clean),10005,316981
+= delivered orders,0,316981

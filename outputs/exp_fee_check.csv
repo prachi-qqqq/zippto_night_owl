@@ -1,0 +1,5 @@
+exp_group,segment,orders,share_zero_fee,avg_delivery_fee
+control,Night,13589,0.0,25.0
+free_delivery,Night,15754,1.0,0.0
+control,Day,71512,0.0,15.0
+free_delivery,Day,72871,0.0,15.0
