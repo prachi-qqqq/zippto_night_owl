@@ -1,9 +1,9 @@
 {
   "q1": 316981,
   "q2": {
-    "Bengaluru": 32123771.740000024,
+    "Bengaluru": 32123771.74000002,
     "Mumbai": 29164027.48999997,
-    "Gurugram": 17017372.65999998,
+    "Gurugram": 17017372.659999985,
     "Hyderabad": 16815852.519999992
   },
   "q3": {
@@ -25,12 +25,12 @@
   },
   "q7": {
     "worst_city": "Hyderabad",
-    "cm_per_night_order": -60.78185813080414,
+    "cm_per_night_order": -60.78185813080413,
     "city_night_cm": {
-      "Hyderabad": -60.78185813080414,
+      "Hyderabad": -60.78185813080413,
       "Gurugram": -59.172202099637346,
-      "Mumbai": -17.809276384709637,
-      "Bengaluru": -10.148184210526267
+      "Mumbai": -17.80927638470963,
+      "Bengaluru": -10.148184210526273
     }
   },
   "q8": {
@@ -53,10 +53,10 @@
   "night_cm_per_order": -29.97699631257887,
   "day_cm_per_order": 88.02761017294293,
   "city_night_cm": {
-    "Hyderabad": -60.78185813080414,
+    "Hyderabad": -60.78185813080413,
     "Gurugram": -59.172202099637346,
-    "Mumbai": -17.809276384709637,
-    "Bengaluru": -10.148184210526267
+    "Mumbai": -17.80927638470963,
+    "Bengaluru": -10.148184210526273
   },
   "worst_city": "Hyderabad",
   "breakeven": {

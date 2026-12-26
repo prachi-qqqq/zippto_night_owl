@@ -18,7 +18,7 @@ def load_questions() -> dict[int, str]:
     for line in text.splitlines():
         m = re.match(r"^\s*(\d+)\.\s+(.*)$", line)
         if m:
-            qs[int(m.group(1))] = m.group(2).strip()
+            qs[int(m.group(1))] = m.group(2).replace("**", "").strip()
     assert len(qs) == 12, f"Expected 12 questions in docs/questions.txt, got {len(qs)}"
     return qs
 
