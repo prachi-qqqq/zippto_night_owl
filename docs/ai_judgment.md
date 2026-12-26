@@ -2,11 +2,12 @@
 
 ## 1. Tools used
 
-Claude: problem breakdown and written specifications. Antigravity: implementation.
+Claude, Antigravity
 
 ## 2. Where AI helped
 
-_No `HELPED` entries logged in `docs/ai_log.md`._
+Claude helped in the problem statement breakdown and written specifications. It helped to generate prompts for the Antigravity execution.
+Antigravity helped in writing code, it was very helpful to generate code for this project. It also helped in debugging the code when needed.
 
 ## 3. Where AI was wrong and how it was caught
 
@@ -38,8 +39,8 @@ _No `HELPED` entries logged in `docs/ai_log.md`._
 
 ## 5. Decisions I made myself
 
-HUMAN_TO_FILL
+I selected which AI shall be used for the code generation and execution. I verified the code in between every prompt for better outcome of the project.
 
 ## 6. What I would not trust AI with
 
-HUMAN_TO_FILL
+I could not trust AI for the result generation. I had to check between every prompt so that I could determine the optimal result.
